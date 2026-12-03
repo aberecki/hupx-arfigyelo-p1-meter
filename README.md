@@ -44,4 +44,3 @@ csak akkor küld értesítést, ha az aktuális lekért ár a beállított árk�
 python p1_monitor.py --test-once
 ```
 
-Jelszavakat/tokeneket ne commitolj; használj környezeti változókat vagy GitHub Secrets-et.
